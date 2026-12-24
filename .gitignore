@@ -1,0 +1,23 @@
+# Dependencies and local tooling
+node_modules/
+.pnpm-store/
+
+# Local runtime data and credentials (never publish)
+data/
+*.log
+.env
+.env.*
+
+# Build/release artifacts
+dist/
+release/
+*.zip
+*.tar.gz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~

@@ -1,0 +1,47 @@
+{
+  "name": "@local/dsh-group-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Draggable, non-modal group chat for DeepSeek Harness: explicit @mention routing, per-conversation models, agent-managed membership, and configurable automatic-reply allowances.",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "group-chat",
+    "multi-agent"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "node tests/validate.cjs && node tests/host-integration-test.cjs && node tests/autolimit-migration-test.cjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NO_CLAUDE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

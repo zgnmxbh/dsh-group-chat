@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation group chat",
+    "description": "Put several DSH conversations in one room and talk to them together. Every message needs an explicit @mention: only mentioned conversations are woken, so an agent's post never fans out to every model. Click Group chat at the foot of the sidebar to open a non-modal floating window: drag its title bar to move it, drag the lower-right corner to resize it, or minimize it to a corner pill or hide it while the regular conversation stays usable. Create rooms, invite conversations or create new ones, pick each conversation's model, and read the shared transcript. Agents in a room can also send messages, read recent history, create a new conversation, and add it to the room. Each room has a configurable per-round automatic-reply allowance (minimum 5, or unlimited), restored when the user posts again. Messages recorded in a room are stored locally under the DSH home; removing a member or a room does not delete its original conversations."
+  }
+}

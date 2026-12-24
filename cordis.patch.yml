@@ -1,0 +1,7 @@
+- insert:
+    - id: group-chat
+      name: '@local/dsh-group-chat'
+      config:
+        defaultAutoReplies: 12
+        messagesPerDelivery: 24
+        maxStoredMessages: 2000
