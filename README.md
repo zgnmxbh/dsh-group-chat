@@ -4,6 +4,16 @@
 
 > A community-built, dependency-free DSH plugin: bring several conversations into one non-modal floating room. Messages route only to explicit `@mentions`; each member can use its own model, and agents can create and invite conversations themselves. Source is provided under `GPL-3.0-only` plus an additional No-Claude restriction; see [许可证](#许可证).
 
+## 宣传视频
+
+[![DSH 对话群聊宣传视频封面](media/promo-poster-1280.jpg)](media/dsh-group-chat-promo-1080p.mp4)
+
+- [1080p 配乐版 MP4（51.5 秒）](media/dsh-group-chat-promo-1080p.mp4)
+- [1080p 无配乐版 MP4](media/dsh-group-chat-promo-1080p-silent.mp4)
+- [宣传文案、分镜与时间线](media/promo-copy.md)
+
+视频为原创动态图形功能演示，**不是逐帧实机录屏**；画面中的界面为风格化示意，模型名称为示例。配乐为原创合成音乐，无第三方视频或音乐素材。
+
 ## 功能亮点
 
 - **真正的多对话协作**：成员是普通的 DSH 会话，不是复制出来的文本。你可以打开原对话查看完整过程。
@@ -119,6 +129,7 @@ dsh-group-chat/
 ├─ package.json             # bundle、Client 入口与测试脚本
 ├─ locale/                  # Plugins 页中英文元数据
 ├─ icon.svg                 # 原创插件图标
+├─ media/                   # 宣传视频、封面、文案与分镜
 ├─ tests/                   # 无第三方依赖的 Host 回归测试与静态校验
 ├─ .github/workflows/       # GitHub Actions：Node 22 下运行测试
 ├─ LICENSE                  # GNU GPL v3.0（GPL-3.0-only）完整文本
